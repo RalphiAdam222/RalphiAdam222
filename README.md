@@ -17,10 +17,12 @@ Fresh graduate in Informatics with hands-on experience in administrative support
 
 ## Featured projects
 
-- **Kasir** — Web-based cashier application (TypeScript)
-- **Cardiovascular Disease Risk Prediction** — Thesis, 2025. Classification with ADASYN + XGBoost, with structured preprocessing, validation, and reporting
-- **Online Futsal Field Booking System** — Web & Android app, 2023. MySQL database, Laravel/PHP backend, booking management and reporting
-- **vibecode-cv** — Persona 5-themed web portfolio (HTML, Tailwind CSS, JavaScript)
+- **[IT Helpdesk Ticketing System](https://github.com/RalphiAdam222/helpdesk-ticketing-system)** — Laravel helpdesk with role-based access, ticket assignment, priorities, SLA tracking, comments, and audit history.
+- **[Inventory & Asset Management System](https://github.com/RalphiAdam222/inventory-asset-system)** — Laravel inventory and asset system with borrowing/returns, overdue flags, dashboard, history, and Excel/CSV export.
+- **[Indonesia Beef Consumption vs Economic Capability](https://github.com/RalphiAdam222/indonesia-beef-consumption-analysis)** — Jupyter analysis of FAO/Our World in Data and World Bank data, 1961–2024, with a visual summary dashboard and reproducible notebooks.
+- **[Indonesian Sentiment + Social Network Analysis](https://github.com/RalphiAdam222/sentiment-social-network-analysis)** — TF-IDF + Logistic Regression sentiment classification (88.65% accuracy) with hashtag and mention network analysis.
+- **[Excel Report Automation](https://github.com/RalphiAdam222/excel-report-automation)** — Python/pandas CLI that cleans messy CSV/Excel data and generates formatted multi-sheet Excel reports.
+- **[Cardiovascular Disease Risk Prediction](https://github.com/RalphiAdam222/Prediksi-penyakit-jantung_Tugas-Akhir_Ralphi-Adam-Subekti_1301204190)** — Undergraduate thesis on cardiovascular disease risk prediction with structured preprocessing, validation, and reporting.
 
 See pinned repositories below for code and details.
 
